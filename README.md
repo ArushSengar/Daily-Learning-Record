@@ -4,13 +4,13 @@ A public, evidence-based record of practical learning across cybersecurity, clou
 
 ## Learning archives
 
-- [Arush Sengar — December 2026](2026/Arush%20Sengar/December/README.md): Advent of Cyber 2026 learning records for Days 1–23, poster links where artwork is stored, and separate professional achievements.
+- [Arush Sengar — December 2026](2026/Arush%20Sengar/December/README.md): Advent of Cyber 2026 learning records and posters for Days 1–23, plus separate professional achievements.
 - [Raj — December 2026](2026/Raj/December/): Daily learning logs and supporting Advent of Cyber evidence.
 
 ## Repository structure
 
 - `2026/<Contributor>/<Month>/Days/Day-XX-<Room>/` — One folder per practical learning day.
-- Each Advent of Cyber day folder contains its `learning-record.md` and, when available, its `poster.png`.
+- Each completed Advent of Cyber day folder contains its `learning-record.md` and its poster (`poster.png`, `poster.webp`, or `poster.svg`).
 - `2026/<Contributor>/<Month>/Achievements/` — Certificates and non-daily professional achievements.
 - `2026/<Contributor>/<Month>/General-Logs/` — Repository setup and general progress notes.
 - `templates/` — Reusable templates for consistent learning records.
@@ -26,7 +26,7 @@ Each record should make clear:
 5. **Evidence and source** — The original room, project, or reference link.
 6. **LinkedIn draft** — Included when a public learning post was prepared.
 
-Entries should document real work and verified learning, not generic activity or unsupported claims. Screenshots are retained as evidence; posters are creative summaries and do not replace the original evidence.
+Entries should document real work and verified learning, not generic activity or unsupported claims. Screenshots are retained as evidence; posters are visual learning summaries and do not replace the original room evidence.
 
 ## Daily folder convention
 
@@ -34,8 +34,8 @@ For Advent of Cyber learning folders, keep the structure simple:
 
 ```text
 Day-XX-Room-Name/
-├── poster.png
-└── learning-record.md
+├── learning-record.md
+└── poster.(png | webp | svg)
 ```
 
-Only include a poster when one has actually been created and stored. Do not mark missing artwork as uploaded.
+Only link a poster after its file has been added to the matching day folder. Keep poster format in the README consistent with the actual file.
