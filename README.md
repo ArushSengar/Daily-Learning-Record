@@ -4,7 +4,7 @@ A public, evidence-based record of practical learning across cybersecurity, clou
 
 ## Learning archives
 
-- [Arush Sengar — December 2026](2026/Arush%20Sengar/December/README.md): Advent of Cyber 2026 learning records and posters for Days 1–23, plus separate professional achievements.
+- [Arush Sengar — December 2026](2026/Arush%20Sengar/December/README.md): Advent of Cyber 2026 learning records and posters for Days 1–24, plus separate professional achievements.
 - [Raj — December 2026](2026/Raj/December/): Daily learning logs and supporting Advent of Cyber evidence.
 
 ## Repository structure

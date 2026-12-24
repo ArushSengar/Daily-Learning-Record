@@ -4,7 +4,7 @@ This archive contains day-wise evidence of hands-on cybersecurity learning from 
 
 ## Advent of Cyber 2026
 
-Each completed day has its own folder. Open the learning record for the room summary, task list, concepts explored, key takeaway, LinkedIn draft, and source link. Every day from 01–23 now has a stored poster in its day folder.
+Each completed day has its own folder. Open the learning record for the room summary, task list, concepts explored, key takeaway, LinkedIn draft, and source link. Every day from 01–24 now has a stored poster in its day folder.
 
 | Day | Room | Learning record | Poster |
 |---:|---|---|---|
@@ -31,11 +31,12 @@ Each completed day has its own folder. Open the learning record for the room sum
 | 21 | Top of the Stairs (Linux Privilege Escalation) | [Learning record](Days/Day-21-Top-of-the-Stairs/learning-record.md) | [Poster](Days/Day-21-Top-of-the-Stairs/poster.png) |
 | 22 | Booby-Trapped Invite (AI Security & Indirect Prompt Injection) | [Learning record](Days/Day-22-Booby-Trapped-Invite/learning-record.md) | [Poster](Days/Day-22-Booby-Trapped-Invite/poster.png) |
 | 23 | IAM Home Alone (AWS Cloud Security) | [Learning record](Days/Day-23-IAM-Home-Alone/learning-record.md) | [Poster](Days/Day-23-IAM-Home-Alone/poster.png) |
+| 24 | Merry Christmas, Ya Filthy Animal (The Final Stand) | [Learning record](Days/Day-24-Merry-Christmas-Ya-Filthy-Animal/learning-record.md) | [Poster](Days/Day-24-Merry-Christmas-Ya-Filthy-Animal/poster.svg) |
 
 ### Archive summary
 
-- **23** day-wise learning records are indexed.
-- **23** day folders now contain a poster.
+- **24** day-wise learning records are indexed.
+- **24** day folders now contain a poster.
 - Days **05–17** use editable, vector `poster.svg` summaries based on their existing learning records.
 - Existing poster files for Days **01–04** and **18–23** were retained.
 

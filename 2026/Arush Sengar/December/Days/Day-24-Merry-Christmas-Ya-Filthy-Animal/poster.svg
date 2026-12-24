@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Day 24 — Merry Christmas, Ya Filthy Animal</title>
+<desc id="desc">TryHackMe Advent of Cyber 2026 final day completion poster. The Final Stand, completed at 100 percent.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07162b"/><stop offset=".55" stop-color="#112a43"/><stop offset="1" stop-color="#071323"/></linearGradient>
+<linearGradient id="lime" x2="1"><stop stop-color="#d7ff69"/><stop offset="1" stop-color="#8ee900"/></linearGradient>
+<linearGradient id="red" x2="1"><stop stop-color="#ff5968"/><stop offset="1" stop-color="#b41435"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+.k{font:700 20px Arial,sans-serif;fill:#c9ff55;letter-spacing:3px}
+.t{font:800 52px Arial,sans-serif;fill:#f7f9ff;letter-spacing:-1.5px}
+.sub{font:700 22px Arial,sans-serif;fill:#86dcff;letter-spacing:2px}
+.big{font:900 116px Arial,sans-serif;fill:#caff55}
+.white{font:700 25px Arial,sans-serif;fill:#f7f9ff}
+.small{font:600 17px Arial,sans-serif;fill:#b7cadc;letter-spacing:1px}
+.task{font:800 30px Arial,sans-serif;fill:#fff}
+</style></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<g opacity=".28" fill="none" stroke="#5ccfff">
+<path d="M0 480 C180 350 310 580 500 450 S850 350 1200 470" stroke-width="2"/>
+<path d="M0 520 C180 390 310 620 500 490 S850 390 1200 510" stroke-width="1"/>
+</g>
+<g fill="#d6f3ff" opacity=".55">
+<circle cx="96" cy="120" r="3"/><circle cx="180" cy="210" r="2"/><circle cx="1070" cy="122" r="3"/><circle cx="1120" cy="250" r="2"/><circle cx="960" cy="580" r="2"/><circle cx="220" cy="560" r="3"/><circle cx="760" cy="105" r="2"/><circle cx="540" cy="180" r="2"/>
+</g>
+<rect x="28" y="28" width="1144" height="619" rx="28" fill="none" stroke="#34718e" stroke-width="2"/>
+<text x="72" y="82" class="k">TRYHACKME  /  ADVENT OF CYBER 2026</text>
+<rect x="1010" y="47" width="118" height="48" rx="24" fill="url(#lime)"/>
+<text x="1069" y="79" text-anchor="middle" font-family="Arial" font-size="23" font-weight="900" fill="#10243a">DAY 24</text>
+<text x="72" y="174" class="t">MERRY CHRISTMAS,</text>
+<text x="72" y="238" class="t">YA FILTHY ANIMAL</text>
+<text x="75" y="286" class="sub">THE FINAL STAND</text>
+<rect x="72" y="330" width="1056" height="232" rx="24" fill="#0d2942" stroke="#2f7596" stroke-width="2"/>
+<text x="120" y="414" class="big" filter="url(#glow)">100%</text>
+<text x="126" y="463" class="white">ROOM COMPLETED</text>
+<path d="M570 370 V518" stroke="#356d8a" stroke-width="2"/>
+<text x="630" y="400" class="k">FINAL TASK</text>
+<text x="630" y="449" class="task">The Final Stand</text>
+<text x="630" y="494" class="small">23 DECEMBER 2026  •  30 MIN SHOWN</text>
+<rect x="72" y="590" width="1056" height="26" rx="13" fill="#102f47"/>
+<rect x="72" y="590" width="1056" height="26" rx="13" fill="none" stroke="#416d87"/>
+<rect x="72" y="590" width="1056" height="26" rx="13" fill="url(#lime)"/>
+<text x="600" y="639" text-anchor="middle" class="small">24 DAYS OF HANDS-ON LEARNING  •  ADVENT OF CYBER COMPLETE</text>
+</svg>
